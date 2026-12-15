@@ -12,7 +12,7 @@
     "sync": "astro sync"
   },
   "dependencies": {
-    "@astrojs/ts-plugin": "^1.11.0",
+    "@astrojs/ts-plugin": "^1.11.1",
     "@catppuccin/palette": "^1.8.0",
     "astro": "^7.5.0",
     "astro-icon": "^1.2.0",
